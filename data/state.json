@@ -35785,7 +35785,7 @@
     {
       "edition_key": "2021|Nov 2021||",
       "publication_month": "Nov 2021",
-      "url": "https://scontent-sjc3-1.xx.fbcdn.net/m1/v/t0.84174-6/AQPHM6DduuKRRn-z2OWVSVkFgKJXQtdwYxBJ2nBRLwSyXvIZtcpikikvT7qblbrJ-FEms97hotyITZG5XXHxap8qpARRDPAi_TRaXa8BN4kT8q9jZze7_WE9VLIeKDKBDQhgqST73NnS3Ys5DRbseM47HKH4clQTzOgKkD014g?_nc_gid=So44Yp3szaSvoiwFsMGfHw&_nc_oc=AdqLvBxRVk4kE_tCrpodopEmnMW3oZFj9HxpMGX0SHkvZ-Mlydu3HC68M0lLl4cPtjc&ccb=10-5&oh=00_AQWHH1G7-5_Q__uE-ZF-zn3eQjxGdH-hd8__U43YNcGjLA&oe=6B1F6DE6&_nc_sid=68f2c3",
+      "url": "https://scontent-ord5-1.xx.fbcdn.net/m1/v/t0.84174-6/AQPHM6DduuKRRn-z2OWVSVkFgKJXQtdwYxBJ2nBRLwSyXvIZtcpikikvT7qblbrJ-FEms97hotyITZG5XXHxap8qpARRDPAi_TRaXa8BN4kT8q9jZze7_WE9VLIeKDKBDQhgqST73NnS3Ys5DRbseM47HKH4clQTzOgKkD014g?_nc_gid=fcsHAk74ZzJmQ_6GYAfALg&_nc_oc=Adoxrwx-pBtsW9nDg-NKKEsaemet-LMCVuqKBP9N_o6uPaji2q6Fly_2XotGI9E_PWE&ccb=10-5&oh=00_AQVHyk-hbW-AcqkcN0anbDYJMTFu7E3Fr2ZDCvt5Yicvtg&oe=6B20BF66&_nc_sid=68f2c3",
       "error": "Local PDF failed strict validation. Review file: /home/runner/work/MetaReportsExtractorFinal/MetaReportsExtractorFinal/review/2021-11-30_audit.json",
       "audit": {
         "filename": "AQPHM6DduuKRRn-z2OWVSVkFgKJXQtdwYxBJ2nBRLwSyXvIZtcpikikvT7qblbrJ-FEms97hotyITZG5XXHxap8qpARRDPAi_TRaXa8BN4kT8q9jZze7_WE9VLIeKDKBDQhgqST73NnS3Ys5DRbseM47HKH4clQTzOgKkD014g.pdf",
@@ -36013,12 +36013,12 @@
           }
         ]
       },
-      "failed_at": "2026-12-12T17:06:24.530757+00:00"
+      "failed_at": "2026-12-13T16:19:45.224628+00:00"
     },
     {
       "edition_key": "2021|Oct 2021||",
       "publication_month": "Oct 2021",
-      "url": "https://scontent-sjc3-1.xx.fbcdn.net/m1/v/t0.84174-6/AQN47lwb5OvRfXWCo_a6kDVIKLphJgCwCovFUuB9xTS3WShu6lUEmxquOFXpcu6R2xZvhqU0EUesAXvOkE6OcFPXiYs_WcezagfX7igsQrDRhjv5YI-g1SrqmP_GM2qeiRHqVsqyHQQlAx2EwR16xddfLh0XeH025unnIj08?_nc_gid=So44Yp3szaSvoiwFsMGfHw&_nc_oc=Adq-a-m--lE81klUaL4sgDof0g2Uf5U4zAs175t5qbsztlb1Qm4k-5rRGOWXq3zXJ04&ccb=10-5&oh=00_AQU7voZwYdfE5BqxezyhfOLmZupmZIAE_yHyukZ0_WX6Ew&oe=6B1F4A00&_nc_sid=68f2c3",
+      "url": "https://scontent-ord5-1.xx.fbcdn.net/m1/v/t0.84174-6/AQN47lwb5OvRfXWCo_a6kDVIKLphJgCwCovFUuB9xTS3WShu6lUEmxquOFXpcu6R2xZvhqU0EUesAXvOkE6OcFPXiYs_WcezagfX7igsQrDRhjv5YI-g1SrqmP_GM2qeiRHqVsqyHQQlAx2EwR16xddfLh0XeH025unnIj08?_nc_gid=fcsHAk74ZzJmQ_6GYAfALg&_nc_oc=AdrA72ppctapeYywFS6tG1A_jqfDXxjbrx0nQlKd2H30nQ4HJ0goZes1EUZ_d9xYppY&ccb=10-5&oh=00_AQVmmo_7Vq9Fa1tNegjEeW7FPGO9FTK409wEBylPsKneyw&oe=6B209B80&_nc_sid=68f2c3",
       "error": "Local PDF failed strict validation. Review file: /home/runner/work/MetaReportsExtractorFinal/MetaReportsExtractorFinal/review/2021-10-31_audit.json",
       "audit": {
         "filename": "AQN47lwb5OvRfXWCo_a6kDVIKLphJgCwCovFUuB9xTS3WShu6lUEmxquOFXpcu6R2xZvhqU0EUesAXvOkE6OcFPXiYs_WcezagfX7igsQrDRhjv5YI-g1SrqmP_GM2qeiRHqVsqyHQQlAx2EwR16xddfLh0XeH025unnIj08.pdf",
@@ -36246,12 +36246,12 @@
           }
         ]
       },
-      "failed_at": "2026-12-12T17:06:27.339266+00:00"
+      "failed_at": "2026-12-13T16:19:47.350002+00:00"
     },
     {
       "edition_key": "2021|Jun 2021 (part 2)||",
       "publication_month": "Jun 2021 (part 2)",
-      "url": "https://scontent-sjc3-1.xx.fbcdn.net/m1/v/t0.84174-6/AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6?_nc_gid=So44Yp3szaSvoiwFsMGfHw&_nc_oc=Adr8aqyqfgp1lmE-fSg62adexQXqhOv9fB3cu2czf75NG0lhUg-kjfUyQu4gdxlpIcw&ccb=10-5&oh=00_AQVrnPRe50NfOofym5zXmcXG3e8vYSAVNMDD2hyaNZ5Q0w&oe=6B1F744E&_nc_sid=68f2c3",
+      "url": "https://scontent-ord5-1.xx.fbcdn.net/m1/v/t0.84174-6/AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6?_nc_gid=fcsHAk74ZzJmQ_6GYAfALg&_nc_oc=AdoTIoPLs_bziJM1x-oOVQnZFJIk0q9HgPyzdt_tpzAYQY3Va8JHGdAql5ueJFxHN4k&ccb=10-5&oh=00_AQXIgEaMGQ_PvCBiAiFbS7gFrMJJuC3Xucbc1EYj5xVGsA&oe=6B208D8E&_nc_sid=68f2c3",
       "error": "Local PDF failed strict validation. Review file: /home/runner/work/MetaReportsExtractorFinal/MetaReportsExtractorFinal/review/AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6_audit.json",
       "audit": {
         "filename": "AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6.pdf",
@@ -36275,7 +36275,7 @@
         },
         "row_issues": []
       },
-      "failed_at": "2026-12-12T17:06:29.772462+00:00"
+      "failed_at": "2026-12-13T16:19:49.420783+00:00"
     }
   ],
   "processed_editions": {
