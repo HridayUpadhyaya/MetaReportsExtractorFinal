@@ -35785,7 +35785,7 @@
     {
       "edition_key": "2021|Nov 2021||",
       "publication_month": "Nov 2021",
-      "url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQPHM6DduuKRRn-z2OWVSVkFgKJXQtdwYxBJ2nBRLwSyXvIZtcpikikvT7qblbrJ-FEms97hotyITZG5XXHxap8qpARRDPAi_TRaXa8BN4kT8q9jZze7_WE9VLIeKDKBDQhgqST73NnS3Ys5DRbseM47HKH4clQTzOgKkD014g?_nc_sid=68f2c3&_nc_ht=scontent-iad6-1.xx.fbcdn.net&ccb=19-1&_nc_gid=XAuvyJzr0AjfWyIr1-z4nQ&_nc_zt=14&_nc_enc=U9uCCFVPJUJoXhegyLFjJnszzdtSBqL1lAA6Bihd7hAIbCQwIDvnA5Of_Ysx_jzht72x9v6IESZTXOhtoqiPWoYnGg&oh=00_AQUxDrCo02o1G4vi3ogN3tyfl7mYzBO80ku99SZrZ9sGFA&oe=6B2EB477",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQPHM6DduuKRRn-z2OWVSVkFgKJXQtdwYxBJ2nBRLwSyXvIZtcpikikvT7qblbrJ-FEms97hotyITZG5XXHxap8qpARRDPAi_TRaXa8BN4kT8q9jZze7_WE9VLIeKDKBDQhgqST73NnS3Ys5DRbseM47HKH4clQTzOgKkD014g?_nc_sid=68f2c3&_nc_ht=scontent-iad6-1.xx.fbcdn.net&ccb=19-1&_nc_gid=XVSZvUAuxBQuXv0FqGNi_g&_nc_zt=14&_nc_enc=U_giDgpq0noPqdwfrHuMqs1Lw4Yjp5fOizmnVl5I8JyTZod2tvODosWnIe7_W4aE7-1MmPN_8FXbWEiLaEbxq6ULkQ&oh=00_AQWGLuA007ZJzuf7QQfHpXl5w2sYdWiS2xGaEkS_a7CrCA&oe=6B3005F7",
       "error": "Local PDF failed strict validation. Review file: /home/runner/work/MetaReportsExtractorFinal/MetaReportsExtractorFinal/review/2021-11-30_audit.json",
       "audit": {
         "filename": "AQPHM6DduuKRRn-z2OWVSVkFgKJXQtdwYxBJ2nBRLwSyXvIZtcpikikvT7qblbrJ-FEms97hotyITZG5XXHxap8qpARRDPAi_TRaXa8BN4kT8q9jZze7_WE9VLIeKDKBDQhgqST73NnS3Ys5DRbseM47HKH4clQTzOgKkD014g.pdf",
@@ -36013,12 +36013,12 @@
           }
         ]
       },
-      "failed_at": "2026-12-24T09:06:27.179678+00:00"
+      "failed_at": "2026-12-25T09:16:56.024178+00:00"
     },
     {
       "edition_key": "2021|Oct 2021||",
       "publication_month": "Oct 2021",
-      "url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQN47lwb5OvRfXWCo_a6kDVIKLphJgCwCovFUuB9xTS3WShu6lUEmxquOFXpcu6R2xZvhqU0EUesAXvOkE6OcFPXiYs_WcezagfX7igsQrDRhjv5YI-g1SrqmP_GM2qeiRHqVsqyHQQlAx2EwR16xddfLh0XeH025unnIj08?_nc_sid=68f2c3&_nc_ht=scontent-iad6-1.xx.fbcdn.net&ccb=19-1&_nc_gid=XAuvyJzr0AjfWyIr1-z4nQ&_nc_zt=14&_nc_enc=U-H36rT72tZfG_WxqhneIQIkydLLRUgvqIBcUW4EI3CFC2dQPJDBVM359BAFcNIbMgG-SGYxh7wQiTFiWDIW1fyvAg&oh=00_AQUK94GWDKZTQhvZ3XO6GHJsAFm4BmXLOOaTrBMOfpL_RA&oe=6B2ECC46",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQN47lwb5OvRfXWCo_a6kDVIKLphJgCwCovFUuB9xTS3WShu6lUEmxquOFXpcu6R2xZvhqU0EUesAXvOkE6OcFPXiYs_WcezagfX7igsQrDRhjv5YI-g1SrqmP_GM2qeiRHqVsqyHQQlAx2EwR16xddfLh0XeH025unnIj08?_nc_sid=68f2c3&_nc_ht=scontent-iad6-1.xx.fbcdn.net&ccb=19-1&_nc_gid=XVSZvUAuxBQuXv0FqGNi_g&_nc_zt=14&_nc_enc=U1SwK5gUA1R7R3ZIW8jHLexr5FPAcLxq2iUgRjKEWoID89dl_vDNtW7JQtlzmheboTQR4HEaj1Sep_XIGLx_IE94rw&oh=00_AQV73Qz9CPkaQFCOTDrqr7DDikCJ1mGJrksiFZAFz2djKQ&oe=6B301DC6",
       "error": "Local PDF failed strict validation. Review file: /home/runner/work/MetaReportsExtractorFinal/MetaReportsExtractorFinal/review/2021-10-31_audit.json",
       "audit": {
         "filename": "AQN47lwb5OvRfXWCo_a6kDVIKLphJgCwCovFUuB9xTS3WShu6lUEmxquOFXpcu6R2xZvhqU0EUesAXvOkE6OcFPXiYs_WcezagfX7igsQrDRhjv5YI-g1SrqmP_GM2qeiRHqVsqyHQQlAx2EwR16xddfLh0XeH025unnIj08.pdf",
@@ -36246,12 +36246,12 @@
           }
         ]
       },
-      "failed_at": "2026-12-24T09:06:29.901962+00:00"
+      "failed_at": "2026-12-25T09:16:58.591999+00:00"
     },
     {
       "edition_key": "2021|Jun 2021 (part 2)||",
       "publication_month": "Jun 2021 (part 2)",
-      "url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6?_nc_sid=68f2c3&_nc_ht=scontent-iad6-1.xx.fbcdn.net&ccb=19-1&_nc_gid=XAuvyJzr0AjfWyIr1-z4nQ&_nc_zt=14&_nc_enc=U_TJllZyWojocdpHLnMDDDO8eyZttN2aG7oRX-l6KfhAyv4BcQRz2JNaWG4wUexwkE3K-scS8IB4a7AtPS9UzlODcg&oh=00_AQXgZUrqPiz68C8e1ieEdr-fE7m4nqvLlN-v23iqooQm0Q&oe=6B2ED3F8",
+      "url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6?_nc_sid=68f2c3&_nc_ht=scontent-iad6-1.xx.fbcdn.net&ccb=19-1&_nc_gid=XVSZvUAuxBQuXv0FqGNi_g&_nc_zt=14&_nc_enc=U-tCVksfjo35lRRHg1uy3Rkl6-vMtDxJabhp77C9cuBmITZJAvLu5w2yMM0sCG1YCivholWpa_JLJkvdMyNWHCp4UQ&oh=00_AQWDzf7kY1_ZDV2KrM79Ob5Yuq4Z0hLHpJU3NF54tOLUeQ&oe=6B302578",
       "error": "Local PDF failed strict validation. Review file: /home/runner/work/MetaReportsExtractorFinal/MetaReportsExtractorFinal/review/AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6_audit.json",
       "audit": {
         "filename": "AQN_hHC5hl1vYjcL1MFI_FuRKu9Bu2I-jTZD8ImwoZCC_7zXxcQAno4eWLxu8Qw41fKqVTBZz9bac8xTBbaLAEhr3sO00LACqN6wC4U5cVqx4S6iAWhVAHh1EhU2kedfZ8JOWmCvPmZlcg4aYjPDN7oxMv9cb-69QetqK_K6.pdf",
@@ -36275,7 +36275,7 @@
         },
         "row_issues": []
       },
-      "failed_at": "2026-12-24T09:06:31.936562+00:00"
+      "failed_at": "2026-12-25T09:17:00.309759+00:00"
     }
   ],
   "processed_editions": {
